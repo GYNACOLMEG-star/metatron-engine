@@ -1,0 +1,11 @@
+# 🧼 High-Tannin Persimmon Industrial Extraction Protocol
+
+Standard operating data parameters for extracting high-purity tannin solutions for organic cosmetic soap production.
+
+## ⏳ Step-by-Step Processing Framework
+
+1. **Biomass Maceration:** Process raw high-tannin persimmon fruit bodies down to a uniform grit size of 1.5mm to 3.0mm. Keep processing chambers at 22°C to prevent early chemical decay.
+2. **Aqueous Dissolution:** Submerge the macerated fruit base into an organic solution containing 15% ethanol by volume. 
+3. **Agitation Loop:** Agitate the fluid constantly at 45 RPM inside a sealed tank for a strict timeline of 72 hours.
+4. **Thermal Distillation:** Separate the liquid phase via vacuum distillation at 60°C under reduced pressure (-0.8 bar) to isolate high-density tannin polyphenols.
+5. **Saponification Integration:** Pour the finished liquid extract blend directly into the cooling base oils (coconut/olive base blends) at exactly 42°C at a weight metric of 3.5% total volume to achieve natural shelf stabilization.
